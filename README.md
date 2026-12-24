@@ -1,18 +1,19 @@
-# NEWIN TOP – GitHub Pages Website
+# NEWIN TOP — Landing Page
 
-This is a static HTML website and can be hosted directly with GitHub Pages. It does not require PHP, MySQL, Node.js, or a build process.
+Static Persian (RTL) landing page. No build step.
 
 ## Publish with GitHub Pages
+1. Create a new **public** repository on github.com.
+2. Choose **Add file → Upload files** and drag in everything in this folder
+   (`index.html`, `images/`, `README.md`). `index.html` must be at the top level. Commit.
+3. Open **Settings → Pages**. Under *Build and deployment*, set Source to
+   **Deploy from a branch**, Branch **main**, folder **/ (root)**, then **Save**.
+4. After a few minutes the site is at `https://USERNAME.github.io/REPOSITORY/`.
 
-1. Sign in to GitHub and create a new **public** repository (for example: `newin-top`).
-2. Upload `index.html`, `.nojekyll`, and this `README.md` to the repository root (not inside another folder).
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/(root)**, then click **Save**.
-6. Wait a few minutes. GitHub will show the published website URL in the Pages section. It will usually look like `https://YOUR-USERNAME.github.io/newin-top/`.
+## Contact form
+The form has no server. It opens the visitor's email app with a message to
+newintop0@gmail.com. Phone numbers and email are edited in `index.html`.
 
-## Notes
-
-- The homepage file is already named `index.html`, which is the default entry point GitHub Pages expects.
-- The contact form uses the visitor's email application (`mailto:`); it does not store or send submissions through a server.
-- WhatsApp and telephone links work as external links. No database or backend is included in GitHub Pages hosting.
+## یادداشت
+برای تغییر شماره‌ها یا ایمیل، فایل `index.html` را ویرایش کنید.
+پوشه `images` باید در کنار `index.html` بماند.
